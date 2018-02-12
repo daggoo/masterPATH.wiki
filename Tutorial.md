@@ -1,6 +1,6 @@
 The whole pipeline can be split into ** steps.
 
-****Step 1** Create objects of 5 main classes.**
+# ****Step 1** Create objects of 5 main classes.**
 
          DBManager dbutils = new DBManager();
          NetworkManager nutils = new NetworkManager();
@@ -31,7 +31,7 @@ where `file_nodes` -- file with information on nodes, `file_interactions` -- fil
 
 The command `nutils.build_map_of_neighbors(nw);` is required to create a map of direct neighbors for each node, `nw` -- is a network object.
          
-****Step 3** Analysis. **
+****Step 3** Analysis.**
 
 First, load the source/target lists (e.g. "hit list" and "list of final implementers"):
 
