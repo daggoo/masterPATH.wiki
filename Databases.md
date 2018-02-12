@@ -21,4 +21,11 @@ http://signor.uniroma2.it/downloads.php
 
 http://www.tfacts.org/TFactS-new/TFactS-v2/index1.html
 
+**TransmiR database:**
+
+http://www.cuilab.cn/transmir
+
+**miRTarBase database**
+
+http://mirtarbase.mbc.nctu.edu.tw/php/download.php
 
