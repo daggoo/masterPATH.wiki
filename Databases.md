@@ -29,3 +29,5 @@ http://www.cuilab.cn/transmir
 
 http://mirtarbase.mbc.nctu.edu.tw/php/download.php
 
+
+Please, email nrubanova@gmail.com if you need already merged networks.
