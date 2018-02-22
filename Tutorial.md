@@ -72,5 +72,7 @@ where `input_file` - input file from the previous step, `output_file` -- output 
 
 **3.5** Calculating statistical significance of the centrality scores.
 
-rand.permute_phenotype_label(all, nutils, putils, outils, dbutils, FoldersPaths.OGrandom_path_ppi, "OGR", 10000, hit_list, dbutils.hugo_by_id, FoldersPaths.fpOG_ppi);
-        rand.calculate_p_values_phenotype_label_permutation_ppi(all, nutils, putils, outils, dbutils, FoldersPaths.OGrandom_path_ppi + "foundDF.txt_top_ranked", FoldersPaths.foundDFOG_ppi + "_top_ranked__unique_overrepr_w_names_pthconn", FoldersPaths.OGrandom_path_ppi + "RandomHitGenes_lists.txt", initial_hitlist_size, 5, dbutils.hugo_by_id);
+        rand.permute_phenotype_label(nw, nutils, putils, outils, dbutils, file1, prefix, number_of_permutations,  HGNC_nomenclature);
+        rand.calculate_p_values_phenotype_label_permutation_ppi(nw, nutils, putils, outils, dbutils, file1, file2, file3, n1, HGNC_nomenclature);
+
+`nw` -- network, `nutils` -- NetworkManager object, `putils` -- PathwayManager object, `outils` -- CentralityManager object, `dbutils` -- DatabaseManager object, `number_of_permutations` -- number of permutations (usually 1000), `prefix` -- text prefix for generating the shortest paths IDs, `HGNC_nomenclature` -- a link to a crossmap of HGNC gene ids - HGNC official gene symbols.
