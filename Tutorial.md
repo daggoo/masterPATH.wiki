@@ -1,4 +1,4 @@
-The whole pipeline can be split into ** steps.
+The whole pipeline can be split into 3 steps.
 
 ****Step 1** Create objects of 5 main classes.**
 
