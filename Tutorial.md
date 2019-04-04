@@ -19,7 +19,7 @@ where `file_nodes` -- file with information on nodes, `file_interactions` -- fil
 
 or by loading databases and integrating them into one network:
 
-         nw.loadNetwork2(nutils, putils, outils, dbutils);
+         nw.integrateNetwork(nutils, putils, outils, dbutils);
          nutils.build_map_of_neighbors(nw);
 
 
