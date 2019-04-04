@@ -19,9 +19,10 @@ where `file_nodes` -- file with information on nodes, `file_interactions` -- fil
 
 or by loading databases and integrating them into one network:
 
-         nw.integrateNetwork(nutils, putils, outils, dbutils);
+         nw.integrateNetwork(nutils, putils, outils, dbutils, dbs);
          nutils.build_map_of_neighbors(nw);
 
+where `dbs` is an array of 0s and 1s of size 8. In this array, position 0 is reserved for HPRD db, position 1 for HIPPUE db, position 2 for Signor db, position 3 for Signalink db, position 4 for KEGG, position 5 for transMir db, position 6 for mirTarBase db, position 7 for tFacts db. If you would like to include a db to a network put 1 in its position, put 0 in its position if you prefer a network without this database.
 
 One can save a network to a file by using 
 
